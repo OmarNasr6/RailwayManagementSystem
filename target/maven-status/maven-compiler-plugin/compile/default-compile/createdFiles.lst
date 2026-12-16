@@ -1,8 +1,10 @@
 com\ainshams\railway\DataSeeder.class
-com\ainshams\railway\RailwayManagementSystem.class
 com\ainshams\railway\Trip.class
 com\ainshams\railway\PassengerPhone.class
-com\ainshams\railway\Ticket.class
 com\ainshams\railway\Train.class
+com\ainshams\railway\RecordManager.class
+com\ainshams\railway\RailwayManagementSystem.class
+com\ainshams\railway\Ticket.class
 com\ainshams\railway\Station.class
+com\ainshams\railway\MigrationRunner.class
 com\ainshams\railway\Passenger.class
